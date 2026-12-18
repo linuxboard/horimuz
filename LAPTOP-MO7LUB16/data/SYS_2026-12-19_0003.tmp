@@ -1,0 +1,66 @@
+﻿
+ホスト名:                   LAPTOP-MO7LUB16
+OS 名:                      Microsoft Windows 11 Home
+OS バージョン:              10.0.26300 N/A ビルド 26300
+OS 製造元:                  Microsoft Corporation
+OS 構成:                    スタンドアロン ワークステーション
+OS ビルドの種類:            Multiprocessor Free
+登録されている所有者:       andrii
+登録されている組織:         N/A
+プロダクト ID:              00325-81899-32439-AAOEM
+最初のインストール日付:     2026/06/09, 9:23:32
+システム起動時間:           2026/12/17, 12:07:21
+システム製造元:             FUJITSU CLIENT COMPUTING LIMITED
+システム モデル:            FMVWD3A37B
+システムの種類:             x64-based PC
+プロセッサ:                 1 プロセッサインストール済みです。
+                            [01]: Intel64 Family 6 Model 158 Stepping 10 GenuineIntel ~2592 Mhz
+BIOS バージョン:            FUJITSU // Insyde Software Corp. Version 1.21, 2020/06/19
+Windows ディレクトリ:       C:\WINDOWS
+システム ディレクトリ:      C:\WINDOWS\system32
+ブート デバイス:            \Device\HarddiskVolume2
+システム ロケール:          ja;日本語
+入力ロケール:               ja;日本語
+タイム ゾーン:              (UTC+09:00) 大阪、札幌、東京
+物理メモリの合計:           32,485 MB
+利用できる物理メモリ:       20,241 MB
+仮想メモリ: 最大サイズ:     34,533 MB
+仮想メモリ: 利用可能:       23,038 MB
+仮想メモリ: 使用中:         11,495 MB
+ページ ファイルの場所:      C:\pagefile.sys
+ドメイン:                   WORKGROUP
+ログオン サーバー:          \\LAPTOP-MO7LUB16
+ホットフィックス:           6 ホットフィックスがインストールされています。
+                            [01]: KB5137299
+                            [02]: KB5054156
+                            [03]: KB5121794
+                            [04]: KB5143579
+                            [05]: KB5135565
+                            [06]: KB5132688
+ネットワーク カード:        2 NIC(s) インストール済みです。
+                            [01]: Realtek PCIe GbE Family Controller
+                                  接続名:		イーサネット
+                                  状態:          メディアは接続されていません
+                            [02]: Realtek 8822CE Wireless LAN 802.11ac PCI-E NIC
+                                  接続名:		Wi-Fi
+                                  DHCP が有効:	はい
+                                  DHCP サーバー:	192.168.10.1
+                                  IP アドレス
+                                  [01]: 192.168.10.105
+                                  [02]: fe80::bc23:b634:cecc:b229
+仮想化ベースのセキュリティ: 状態: 実行中\
+                            必要なセキュリティ プロパティ:
+                                  仮想化の基本サポート
+                            使用可能なセキュリティのプロパティ:
+                                  仮想化の基本サポート
+                                  セキュア ブート
+                                  DMA 保護
+                                  UEFI コード読み取り専用
+                                  SMM Security Mitigations 1.0
+                                  モード ベース実行制御
+                            Services Configured:
+                            Services Running:
+                            App Control for Business policy: 強制
+                            App Control for Business user mode policy: オフ
+                            有効なセキュリティ機能:
+Hyper-V の要件:             ハイパーバイザーが検出されました。Hyper-V に必要な機能は表示されません。
