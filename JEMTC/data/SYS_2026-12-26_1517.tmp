@@ -1,0 +1,56 @@
+﻿
+ホスト名:               JEMTC
+OS 名:                  Microsoft Windows 11 Home
+OS バージョン:          10.0.22631 N/A ビルド 22631
+OS 製造元:              Microsoft Corporation
+OS 構成:                スタンドアロン ワークステーション
+OS ビルドの種類:        Multiprocessor Free
+登録されている所有者:   user
+登録されている組織:     
+プロダクト ID:          00325-87391-89130-AAOEM
+最初のインストール日付: 2022/11/04, 12:29:03
+システム起動時間:       2026/10/22, 15:36:59
+システム製造元:         TOSHIBA
+システム モデル:        dynabook B65/F
+システムの種類:         x64-based PC
+プロセッサ:             1 プロセッサインストール済みです。
+                        [01]: Intel64 Family 6 Model 78 Stepping 3 GenuineIntel ~2000 Mhz
+BIOS バージョン:        TOSHIBA Version 8.20  , 2018/01/18
+Windows ディレクトリ:   C:\Windows
+システム ディレクトリ:  C:\Windows\system32
+起動デバイス:           \Device\HarddiskVolume1
+システム ロケール:      ja;日本語
+入力ロケール:           ja;日本語
+タイム ゾーン:          (UTC+09:00) 大阪、札幌、東京
+物理メモリの合計:       8,124 MB
+利用できる物理メモリ:   2,730 MB
+仮想メモリ: 最大サイズ: 10,357 MB
+仮想メモリ: 利用可能:   1,153 MB
+仮想メモリ: 使用中:     9,204 MB
+ページ ファイルの場所:  C:\pagefile.sys
+ドメイン:               WORKGROUP
+ログオン サーバー:      \\JEMTC
+ホットフィックス:       5 ホットフィックスがインストールされています。
+                        [01]: KB5066133
+                        [02]: KB5012170
+                        [03]: KB5027397
+                        [04]: KB5068865
+                        [05]: KB5068070
+ネットワーク カード:    3 NIC(s) インストール済みです。
+                        [01]: Intel(R) Ethernet Connection I219-V
+                              接続名:		イーサネット 10
+                              状態:          メディアは接続されていません
+                        [02]: Intel(R) Dual Band Wireless-AC 8260
+                              接続名:		Wi-Fi 2
+                              DHCP が有効:	はい
+                              DHCP サーバー:	192.168.0.1
+                              IP アドレス
+                              [01]: 192.168.0.26
+                              [02]: fe80::37ba:cfbd:f517:54d9
+                        [03]: Bluetooth Device (Personal Area Network)
+                              接続名:		Bluetooth ネットワーク接続 4
+                              状態:          メディアは接続されていません
+Hyper-V の要件:         VM モニター モード拡張機能: はい
+                        ファームウェアで仮想化が有効になっています: はい
+                        第 2 レベルのアドレス変換: はい
+                        データ実行防止が使用できます: はい
