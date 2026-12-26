@@ -1,0 +1,47 @@
+﻿
+Host Name:                 WIN-QPQEHV91SQ5
+OS Name:                   Microsoft Windows Server 2016 Standard
+OS Version:                10.0.14393 N/A Build 14393
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Server
+OS Build Type:             Multiprocessor Free
+Registered Owner:          Windows User
+Registered Organization:   
+Product ID:                00377-20480-79982-AAOEM
+Original Install Date:     06-02-2026, 13:35:05
+System Boot Time:          18-12-2026, 14:24:32
+System Manufacturer:       Dell Inc.
+System Model:              PowerEdge T30
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 94 Stepping 3 GenuineIntel ~800 Mhz
+BIOS Version:              Dell Inc. 1.0.15, 12-07-2018
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume8
+System Locale:             4009
+Input Locale:              00004009
+Time Zone:                 (UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi
+Total Physical Memory:     8,058 MB
+Available Physical Memory: 4,537 MB
+Virtual Memory: Max Size:  9,338 MB
+Virtual Memory: Available: 6,152 MB
+Virtual Memory: In Use:    3,186 MB
+Page File Location(s):     C:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\WIN-QPQEHV91SQ5
+Hotfix(s):                 4 Hotfix(s) Installed.
+                           [01]: KB3192137
+                           [02]: KB5012170
+                           [03]: KB5073447
+                           [04]: KB5073722
+Network Card(s):           1 NIC(s) Installed.
+                           [01]: Intel(R) Ethernet Connection (2) I219-LM
+                                 Connection Name: Ethernet
+                                 DHCP Enabled:    No
+                                 IP address(es)
+                                 [01]: 192.168.1.252
+Hyper-V Requirements:      VM Monitor Mode Extensions: Yes
+                           Virtualization Enabled In Firmware: Yes
+                           Second Level Address Translation: Yes
+                           Data Execution Prevention Available: Yes
